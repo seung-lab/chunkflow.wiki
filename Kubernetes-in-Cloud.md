@@ -23,7 +23,7 @@ kops create cluster $NAME \
     --node-count 1 \
     --node-size p2.xlarge \
     --node-volume-size 20 \
-    --cloud-labels "Team=MyTeam,Owner=Jingpeng Wu" \
+    --cloud-labels "Team=MyTeam,Owner=MyName" \
     --dry-run \
     -o yaml > $NAME.yaml
 ```
