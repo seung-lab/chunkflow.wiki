@@ -4,6 +4,10 @@ easy to use web console
 # AWS
 we use [kops](https://github.com/kubernetes/kops) to create clusters in AWS. It is easy to use and manage. kops is the kubectl of cluster. AWS was officially supported and it can also work with other cloud vendors. 
 
+## Setup the key and roles
+follow the setup [here](https://github.com/kubernetes/kops/blob/master/docs/aws.md).
+
+## Create cluster
 
 create-cluster.sh
 ```
