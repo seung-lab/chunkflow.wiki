@@ -34,11 +34,11 @@ run this script and it will generate yml file for kops
 edite the yaml file and add `maxPrice: "your_bidding_price"` under the worker section.
 
 ```
-kops create -f inference.k8s.local.yaml 
-kops create secret --name inference.k8s.local sshpublickey admin -i ~/.ssh/id_rsa.pub
-kops update cluster inference.k8s.local --yes
+kops create -f chunkflow.k8s.local.yaml 
+kops create secret --name chunkflow.k8s.local sshpublickey admin -i ~/.ssh/id_rsa.pub
+kops update cluster chunkflow.k8s.local --yes
 kubectl get nodes
 ```
 
 delete cluster
-    kops delete -f inference.k8s.local.yaml --yes
+    kops delete -f chunkflow.k8s.local.yaml --yes
