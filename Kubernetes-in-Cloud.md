@@ -47,4 +47,4 @@ delete cluster
 ## GPU suport
 in [kops documentation](https://github.com/kubernetes/kops/tree/master/hooks/nvidia-device-plugin)
 
-## connect with [kubectl](https://github.com/kubernetes/kops/blob/master/docs/kubectl.md)
+## Connect with [kubectl](https://github.com/kubernetes/kops/blob/master/docs/kubectl.md)
