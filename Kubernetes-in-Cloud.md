@@ -50,6 +50,7 @@ delete cluster
 
 ## GPU suport
 in [kops documentation](https://github.com/kubernetes/kops/tree/master/hooks/nvidia-device-plugin)
+Note that the setup only support CUDA9.1 in default.
 
 ## Connect with kubectl
 In default, kubectl will be set up after using kops. We'll lost the kubectl connection to AWS once we connect it to other cloud, such as Google Cloud. We can reconnect kubectl to AWS following the steps [here](https://github.com/kubernetes/kops/blob/master/docs/kubectl.md).
