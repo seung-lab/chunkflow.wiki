@@ -1,0 +1,44 @@
+# Google Cloud 
+easy to use web console
+
+# AWS
+we use [kops](https://github.com/kubernetes/kops) to create clusters in AWS. It is easy to use and manage.
+
+
+create-cluster.sh
+```
+#!/bin/sh
+
+
+# use k8x.local in cluster name to enable gossip DNS setup
+export NAME=chunkflow.k8s.local
+export KOPS_STATE_STORE=s3://chunkflow-cluster-state-store
+
+kops create cluster $NAME \
+    --zones us-east-1c \
+    --master-count 1 \
+    --master-zones us-east-1c \
+    --master-size m3.medium  \
+    --master-volume-size 10 \
+    --node-count 1 \
+    --node-size p2.xlarge \
+    --node-volume-size 20 \
+    --cloud-labels "Team=MyTeam,Owner=Jingpeng Wu" \
+    --dry-run \
+    -o yaml > $NAME.yaml
+```
+run this script and it will generate yml file for kops
+
+    ./create-cluster.sh 
+
+edite the yaml file and add `maxPrice: "your_bidding_price"` under the worker section.
+
+```
+kops create -f inference.k8s.local.yaml 
+kops create secret --name inference.k8s.local sshpublickey admin -i ~/.ssh/id_rsa.pub
+kops update cluster inference.k8s.local --yes
+kubectl get nodes
+```
+
+delete cluster
+    kops delete -f inference.k8s.local.yaml --yes
