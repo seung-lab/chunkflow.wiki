@@ -43,3 +43,8 @@ kubectl get nodes
 delete cluster
 
     kops delete -f chunkflow.k8s.local.yaml --yes
+
+## GPU suport
+in [kops documentation](https://github.com/kubernetes/kops/tree/master/hooks/nvidia-device-plugin)
+
+## connect with [kubectl](https://github.com/kubernetes/kops/blob/master/docs/kubectl.md)
