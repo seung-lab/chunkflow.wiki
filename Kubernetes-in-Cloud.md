@@ -49,7 +49,8 @@ delete cluster
     kops delete -f chunkflow.k8s.local.yaml --yes
 
 ## GPU suport
-in [kops documentation](https://github.com/kubernetes/kops/tree/master/hooks/nvidia-device-plugin)
+in [kops documentation](https://github.com/kubernetes/kops/tree/master/hooks/nvidia-device-plugin).
+
 Note that the setup only support CUDA9.1 in default.
 
 ## Connect with kubectl
