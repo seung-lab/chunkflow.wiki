@@ -41,4 +41,5 @@ kubectl get nodes
 ```
 
 delete cluster
+
     kops delete -f chunkflow.k8s.local.yaml --yes
