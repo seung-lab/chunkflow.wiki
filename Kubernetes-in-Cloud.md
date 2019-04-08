@@ -31,7 +31,7 @@ run this script and it will generate yml file for kops
 
     ./create-cluster.sh 
 
-edite the yaml file and add `maxPrice: "your_bidding_price"` under the worker section.
+edite the yaml file and add `maxPrice: "your_bidding_price"` under the worker section. The `maxPrice` item will make kops allocate spot instances rather than default on-demand instances. This feature was not supported in command line interface yet. That's why we need the yaml file here.
 
 ```
 kops create -f chunkflow.k8s.local.yaml 
