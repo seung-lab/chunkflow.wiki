@@ -11,15 +11,6 @@ kubectl create secret generic secrets \
 delete secret
     kubectl delete secret --all 
 
-## reconfig cluster
-```
-gcloud container clusters resize my-cluster --region us-central1 --node-pool gpu-pool-1 --size 1
-
-kubectl edit configmap kube-dns-autoscaler --namespace=kube-system
-```
-## reconnect
-`gcloud container clusters get-credentials my-cluster`
-
 ## monitor and watch
 get the pod id
 
@@ -36,10 +27,22 @@ There is no bandwidth usage in Kubernetes, we can only monitor it in `instance g
 - create: `kubectl apply -f deploy.yml`
 - check:  `kubectl get deployments`
 - delete: `kubectl delete deployment inference`
-- sclae: `kubectl scale --replicas=85 -f deploy.yml`
+- scale: `kubectl scale --replicas=85 -f deploy.yml`
 
 # Google Cloud 
+The complete [documentation](https://cloud.google.com/kubernetes-engine/docs/).
+
 easy to use web console
+
+## reconfig cluster
+```
+gcloud container clusters resize my-cluster --region us-central1 --node-pool gpu-pool-1 --size 1
+
+kubectl edit configmap kube-dns-autoscaler --namespace=kube-system
+```
+
+## reconnect
+`gcloud container clusters get-credentials my-cluster`
 
 ## [Install NVIDIA drivers](https://cloud.google.com/kubernetes-engine/docs/how-to/gpus#installing_drivers)
 ```
