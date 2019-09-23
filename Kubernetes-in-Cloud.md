@@ -3,9 +3,9 @@
 ## build secret pod for mounting
 ```
 kubectl create secret generic secrets \
---from-file=~/.cloudvolume/secrets/google-secret.json \
---from-file=~/.cloudvolume/secrets/aws-secret.json \
---from-file=~/.cloudvolume/secrets/boss-secret.json
+--from-file=$HOME/.cloudvolume/secrets/google-secret.json \
+--from-file=$HOME/.cloudvolume/secrets/aws-secret.json \
+--from-file=$HOME/.cloudvolume/secrets/boss-secret.json
 ```
 
 delete secret
