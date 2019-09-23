@@ -20,6 +20,10 @@ watch the logs
 
     watch kubectl logs pod-id
 
+config dns servers
+
+    kubectl edit configmap kube-dns-autoscaler --namespace=kube-system
+
 We can monitor the traffic operations per second in Kubernetes deployment monitor interface.
 There is no bandwidth usage in Kubernetes, we can only monitor it in `instance group` monitor interface.
 
@@ -34,11 +38,9 @@ The complete [documentation](https://cloud.google.com/kubernetes-engine/docs/).
 
 easy to use web console
 
-## reconfig cluster
+## resize cluster
 ```
 gcloud container clusters resize my-cluster --region us-central1 --node-pool gpu-pool-1 --size 1
-
-kubectl edit configmap kube-dns-autoscaler --namespace=kube-system
 ```
 
 ## Reconnect
