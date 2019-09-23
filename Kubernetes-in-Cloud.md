@@ -41,7 +41,7 @@ gcloud container clusters resize my-cluster --region us-central1 --node-pool gpu
 kubectl edit configmap kube-dns-autoscaler --namespace=kube-system
 ```
 
-## reconnect
+## Reconnect
 `gcloud container clusters get-credentials my-cluster`
 
 ## [Install NVIDIA drivers](https://cloud.google.com/kubernetes-engine/docs/how-to/gpus#installing_drivers)
