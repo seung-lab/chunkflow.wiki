@@ -40,7 +40,7 @@ easy to use web console
 
 ## resize cluster
 ```
-gcloud container clusters resize my-cluster --region us-central1 --node-pool gpu-pool-1 --size 1
+gcloud container clusters resize my-cluster --region us-central1 --node-pool gpu-pool-1 --num-nodes 1
 ```
 
 ## Reconnect
