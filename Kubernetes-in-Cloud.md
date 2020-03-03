@@ -102,7 +102,7 @@ delete cluster
 ## GPU suport
 in [kops documentation](https://github.com/kubernetes/kops/tree/master/hooks/nvidia-device-plugin).
 
-Note that the setup only support CUDA9.1. K80 GPUs needs cuda9 and T4 needs cuda10.
+Note that the setup only support CUDA9.1. K80 GPUs needs cuda9 and T4 needs cuda10. This is required for both Google Cloud and AWS!
 
 
 ## Connect with kubectl
